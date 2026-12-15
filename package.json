@@ -1,0 +1,11 @@
+{
+  "name": "software-qa-automation-lab",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "API contract schema validator and automated QA regression suite.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "author": "Rayees Yousuf",
+  "license": "MIT"
+}
